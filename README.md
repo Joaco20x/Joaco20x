@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Joaquín%20Valenzuela&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Ingeniería%20Civil%20Informática%20·%20UCT&descAlignY=58&descSize=18" alt="Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Joaqu%C3%ADn%20Valenzuela&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Ingenier%C3%ADa%20Civil%20Inform%C3%A1tica%20%C2%B7%20UCT&descAlignY=58&descSize=18" alt="Banner" />
 </p>
 
 <p align="center">
@@ -22,16 +22,16 @@
 
 ## 🛠️ Stack
 
-**Lenguajes:** C# · Python · Go · C++
+**Lenguajes:** C# · Python · Go
 
-**Backend y frameworks:** .NET Core · FastAPI · Django · gRPC
+**Backend y frameworks:** .NET Core · FastAPI
 
 **Bases de datos:** PostgreSQL · MongoDB · MySQL
 
-**Infra y herramientas:** Docker · Git · Linux (Arch) 
+**Infra y herramientas:** Docker · Git · Linux (Arch)
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,py,fastapi,django,go,cpp,postgres,mongodb,mysql,docker,linux,arch,git,grpc&theme=dark&perline=8" alt="Skills" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,py,fastapi,go,postgres,mongodb,mysql,docker,linux,arch,git&theme=dark&perline=8" alt="Skills" />
 </p>
 
 <br>
@@ -49,7 +49,7 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Joaco20x&theme=tokyonight&hide_border=true" alt="Racha de commits" width="98%" />
 </p>
 
-
+---
 
 ## 📫 Contacto
 
