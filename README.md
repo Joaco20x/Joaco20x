@@ -38,6 +38,24 @@
 
 ---
 
+## 🚀 Proyecto Destacado
+
+### 🗺️ UCT Map
+Sistema de mapa universitario para la **Universidad Católica de Temuco** con arquitectura de microservicios en C#, API Gateway, persistencia en PostgreSQL y MongoDB, y módulos para campus, horarios e incidentes.
+
+<p align="center">
+  <img src="./assets/uct-map-ui.png" alt="Interfaz del mapa UCT Map" width="48%" />
+  <img src="./assets/uct-map-arch.png" alt="Arquitectura de microservicios UCT Map" width="48%" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Joaco20x/uct-map">Ver repositorio →</a>
+</p>
+
+<br>
+
+---
+
 ## 📊 Actividad
 
 <p align="center">
